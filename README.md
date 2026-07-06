@@ -38,7 +38,7 @@ This activity is meant to help you communicate clear instructions. First, choose
 - The listeners may NOT communicate with each other
 - The listeners may NOT view each other’s or the speaker’s paper until the drawing is complete
 
-After all of the listeners have completed their drawings, have everyone compare with the speaker’s original art. Create a pdf document named `giving_instructions.pdf` and answer the following questions. Use complete sentences with about 50 words in each of your answers. Include a picture of the art that everyone created in the document.
+After all of the listeners have completed their drawings, have everyone compare with the speaker’s original art. Create a pdf document named `giving_instructions.pdf` and answer the following questions as a team. Use complete sentences with about 50 words in each of your answers. Include a picture of the art that everyone created in the document.
 1.	What about the speaker’s instructions worked well?
 2.	What about the speaker’s instructions was difficult to follow?
 3.	If you had to repeat the activity, what would you do differently?
